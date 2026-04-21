@@ -1,0 +1,429 @@
+<div>
+	<table cellspacing="0" cellpadding="4" rules="all" id="MainContent_GridView2" style="background-color:White;border-color:#CC9966;border-width:1px;border-style:None;height:43px;width:889px;border-collapse:collapse;">
+		<tr style="color:#FFFFCC;background-color:#990000;font-weight:bold;">
+			<th scope="col">Semester</th><th scope="col">Coursebranch</th><th scope="col">Att_date</th><th scope="col">Facultyid</th><th scope="col">Facultyname</th><th scope="col">Slot</th><th scope="col">Lecturerhour</th><th scope="col">Coursecode</th><th scope="col">Coursename</th><th scope="col">att_Status</th>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>02-03-2026 00:00:00</td><td>TTS3844</td><td>Dr. RAJENDRAN. T</td><td>S13</td><td>5</td><td>10211CC119</td><td>Cryptography and Network Security</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>02-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>02-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>02-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>02-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>02-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>02-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>8</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>6</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>7</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>8</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>03-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3846</td><td>Dr. MOHAMED SITHIK. M</td><td>S15L10</td><td>7</td><td>10212CC228</td><td>Blockchain Technology</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>6</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>7</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>8</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>CDS031</td><td>ROGER PRAKASH. V.P</td><td>MECH</td><td>5</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>CDS031</td><td>ROGER PRAKASH. V.P</td><td>MECH</td><td>4</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>CDS028</td><td>DURGADEVI. B</td><td>CSE T8_AS 02</td><td>8</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>04-03-2026 00:00:00</td><td>CDS028</td><td>DURGADEVI. B</td><td>CSE T8_AS 02</td><td>9</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>06-03-2026 00:00:00</td><td>TTS3844</td><td>Dr. RAJENDRAN. T</td><td>S13</td><td>5</td><td>10211CC119</td><td>Cryptography and Network Security</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>06-03-2026 00:00:00</td><td>TTS3755</td><td>ABIRAAMI. T.V</td><td>RR_PST</td><td>11</td><td>10211CC313</td><td>Problem Solving Techniques</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>06-03-2026 00:00:00</td><td>TTS3755</td><td>ABIRAAMI. T.V</td><td>RR_PST</td><td>9</td><td>10211CC313</td><td>Problem Solving Techniques</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T18_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T18_AS 02</td><td>3</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T18_AS 02</td><td>4</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>CDS025</td><td>SABARI GIRISH. G</td><td>IT_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>CDS025</td><td>SABARI GIRISH. G</td><td>IT_AS 02</td><td>4</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>CDS033</td><td>SONY KUMARI. T</td><td>CSE T19_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>CDS033</td><td>SONY KUMARI. T</td><td>CSE T19_AS 02</td><td>3</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>TTS4113</td><td>Dr. NAGAPPAN. M</td><td>CSE T17_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>07-03-2026 00:00:00</td><td>TTS4113</td><td>Dr. NAGAPPAN. M</td><td>CSE T17_AS 02</td><td>3</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>09-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>8</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>09-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>09-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>09-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>09-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>09-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>09-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>10-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>10-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>10-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>10-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>10-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>10-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>11-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>11-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>11-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>11-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE T7_AS 02</td><td>8</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>11-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE T7_AS 02</td><td>9</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3846</td><td>Dr. MOHAMED SITHIK. M</td><td>RR_DS</td><td>1</td><td>10211CC101</td><td>Data Structures</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3970</td><td>MOHAMMED UVEISE. S.A</td><td>S11L12</td><td>6</td><td>10211CC202</td><td>Design and Analysis of Algorithms</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3970</td><td>MOHAMMED UVEISE. S.A</td><td>S11L12</td><td>7</td><td>10211CC202</td><td>Design and Analysis of Algorithms</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3970</td><td>MOHAMMED UVEISE. S.A</td><td>NR_DAA</td><td>1</td><td>10211CC202</td><td>Design and Analysis of Algorithms</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3846</td><td>Dr. MOHAMED SITHIK. M</td><td>S17L2</td><td>5</td><td>10211CC210</td><td>Big Data Analytics</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>S16L10</td><td>3</td><td>10211CC224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>S16L10</td><td>2</td><td>10211CC224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3848</td><td>Dr.S. PRIYA</td><td>S22L8</td><td>3</td><td>10211CC226</td><td>Java Programming</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3865</td><td>SARANYA. R</td><td>L11</td><td>4</td><td>10211CC306</td><td>Competitive Coding - I</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3865</td><td>SARANYA. R</td><td>L11</td><td>5</td><td>10211CC306</td><td>Competitive Coding - I</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3146</td><td>Dr.ANGELINE LYDIA</td><td>E1</td><td>2</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3146</td><td>Dr.ANGELINE LYDIA</td><td>E1</td><td>3</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3985</td><td>Dr. HAFIZUR RAHMAN</td><td>E1</td><td>2</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3985</td><td>Dr. HAFIZUR RAHMAN</td><td>E1</td><td>3</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3991</td><td>Dr. NATTESHAN. N.V.S</td><td>E2</td><td>4</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS4013</td><td>Dr. KAVIARASAN. S</td><td>E1</td><td>3</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS4013</td><td>Dr. KAVIARASAN. S</td><td>E1</td><td>2</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>S15L12</td><td>7</td><td>10212CC228</td><td>Blockchain Technology</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>S15L12</td><td>6</td><td>10212CC228</td><td>Blockchain Technology</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3846</td><td>Dr. MOHAMED SITHIK. M</td><td>S15L10</td><td>2</td><td>10212CC228</td><td>Blockchain Technology</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3846</td><td>Dr. MOHAMED SITHIK. M</td><td>S15L10</td><td>3</td><td>10212CC228</td><td>Blockchain Technology</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>9</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>8</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>1</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>TTS3845</td><td>Dr. RAMAMOORTHI. S</td><td>S19L7L13</td><td>4</td><td>10212CC292</td><td>Applied Programming Skills</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE S19</td><td>7</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE S19</td><td>6</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>CDS005</td><td>SUBBIAH. M</td><td>CSE T11_AS 02</td><td>9</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>CDS005</td><td>SUBBIAH. M</td><td>CSE T11_AS 02</td><td>8</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>CDS033</td><td>SONY KUMARI. T</td><td>ECE T10</td><td>4</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>12-03-2026 00:00:00</td><td>CDS033</td><td>SONY KUMARI. T</td><td>ECE T10</td><td>5</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>13-03-2026 00:00:00</td><td>TTS3844</td><td>Dr. RAJENDRAN. T</td><td>S13</td><td>5</td><td>10211CC119</td><td>Cryptography and Network Security</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>13-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>8</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>13-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>9</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>13-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>1</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3845</td><td>Dr. RAMAMOORTHI. S</td><td>RR_MCA</td><td>1</td><td>10211CC129</td><td>Modern Computer Architecture</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>8</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>S15L12</td><td>6</td><td>10212CC228</td><td>Blockchain Technology</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>1</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>16-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>6</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>7</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>8</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>17-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3844</td><td>Dr. RAJENDRAN. T</td><td>S13</td><td>2</td><td>10211CC119</td><td>Cryptography and Network Security</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>6</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>7</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>8</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>CDS028</td><td>DURGADEVI. B</td><td>CSE S11</td><td>5</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE T7_AS 02</td><td>8</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>18-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE T7_AS 02</td><td>9</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>23-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>23-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>23-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>23-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>23-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>23-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>6</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>7</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>8</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T6_AS 02</td><td>8</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>24-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T6_AS 02</td><td>9</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>8</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>S15L12</td><td>7</td><td>10212CC228</td><td>Blockchain Technology</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>6</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>7</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>8</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE T7_AS 02</td><td>8</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>25-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>CSE T7_AS 02</td><td>9</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>26-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>S16L10</td><td>3</td><td>10211CC224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>26-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>S16L10</td><td>2</td><td>10211CC224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>26-03-2026 00:00:00</td><td>TTS3146</td><td>Dr.ANGELINE LYDIA</td><td>E1</td><td>3</td><td>10211CS224</td><td>Full Stack Application Development</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>26-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>9</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>26-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>1</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>26-03-2026 00:00:00</td><td>TTS3981</td><td>SHAHUL HAMEED. C</td><td>H-IAM-CSH-IAM-CSLAB</td><td>8</td><td>10212CC250</td><td>Identity Access Management</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>27-03-2026 00:00:00</td><td>TTS3865</td><td>SARANYA. R</td><td>RR_CCI</td><td>1</td><td>10211CC306</td><td>Competitive Coding - I</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>27-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>8</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>27-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>9</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>27-03-2026 00:00:00</td><td>TTS3739</td><td>AISHWARYA. B</td><td>H-SC-CSH-SCLAB-CS</td><td>1</td><td>10212CC226</td><td>Secure Coding</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>TTS3865</td><td>SARANYA. R</td><td>RR_CCI</td><td>1</td><td>10211CC306</td><td>Competitive Coding - I</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>3</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>4</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL-CS-2</td><td>5</td><td>10215CC956</td><td>Applied Digital Forensic Investigation &amp; Analysis</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>SS-02 RR_01</td><td>4</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>SS-02 RR_01</td><td>5</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T18_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T18_AS 02</td><td>3</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T18_AS 02</td><td>4</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS023</td><td>SARAVANAN. M</td><td>CSE T18_AS 02</td><td>5</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS025</td><td>SABARI GIRISH. G</td><td>IT_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS025</td><td>SABARI GIRISH. G</td><td>IT_AS 02</td><td>4</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS025</td><td>SABARI GIRISH. G</td><td>IT_AS 02</td><td>5</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS028</td><td>DURGADEVI. B</td><td>CSE T20_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS028</td><td>DURGADEVI. B</td><td>CSE T20_AS 02</td><td>3</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS028</td><td>DURGADEVI. B</td><td>CSE T20_AS 02</td><td>5</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS031</td><td>ROGER PRAKASH. V.P</td><td>CSE(CS)_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS031</td><td>ROGER PRAKASH. V.P</td><td>CSE(CS)_AS 02</td><td>3</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS031</td><td>ROGER PRAKASH. V.P</td><td>CSE(CS)_AS 02</td><td>4</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS031</td><td>ROGER PRAKASH. V.P</td><td>CSE(CS)_AS 02</td><td>5</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS033</td><td>SONY KUMARI. T</td><td>CSE T19_AS 02</td><td>2</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>CDS033</td><td>SONY KUMARI. T</td><td>CSE T19_AS 02</td><td>3</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>28-03-2026 00:00:00</td><td>TTS4113</td><td>Dr. NAGAPPAN. M</td><td>CSE T17_AS 02</td><td>4</td><td>10216GE904</td><td>Aptitude Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>6</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>7</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>4</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>5</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>2</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>TTS3896</td><td>SATHEESH KUMAR. M</td><td>IHL_CS</td><td>3</td><td>10215CC955</td><td>Penetration Testing</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>AERO</td><td>3</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr><tr style="color:#330099;background-color:White;">
+			<td>WS2526</td><td>Computer Science and Engineering (Cyber Security)</td><td>30-03-2026 00:00:00</td><td>CDS017</td><td>DIVYABHARATHI. P</td><td>AERO</td><td>2</td><td>10216GE902</td><td>Soft Skills - II</td><td>Not Entered</td>
+		</tr>
+	</table>
+</div>
