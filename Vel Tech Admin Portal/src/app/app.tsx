@@ -6,10 +6,10 @@ import AlmTab from '@/app/tabs/AlmTab';
 import DashboardTab from '@/app/tabs/DashboardTab';
 
 const TABS: { id: Tab; label: string }[] = [
-  { id: 'projects',    label: '📋 Projects'       },
-  { id: 'attendance',  label: '📡 Attendance'      },
-  { id: 'alm',         label: '🧠 Active Learning' },
-  { id: 'dashboard',   label: '📊 Dashboard'       },
+  { id: 'projects',    label: 'Projects'       },
+  { id: 'attendance',  label: 'Attendance'      },
+  { id: 'alm',         label: 'Active Learning' },
+  { id: 'dashboard',   label: 'Dashboard'       },
 ];
 
 function AppShell() {
